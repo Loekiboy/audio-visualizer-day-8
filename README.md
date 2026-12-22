@@ -4,5 +4,7 @@ On a screenshot it doesn't look as cool try it out! https://sound.loekman.hackcl
 
 This is a music visualizer that shows you the music, it is a web page.
 
+I made the music myself in [Bosca Ceoil](https://humnom.net/apps/boscaceoil/beta/)
+
 It was made for [advent](https://advent.hackclub.com/) day 8
 
